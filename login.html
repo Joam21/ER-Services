@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iniciar sesión · ER Services</title>
+<link rel="icon" type="image/png" href="assets/brand/favicon.png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="login-page" data-page="login">
+<main class="login-shell">
+  <section class="login-brand-panel" aria-label="Identidad ER Services">
+    <div></div>
+    <img src="assets/brand/logo-login-showcase.jpg" alt="ER Services · Servicio Técnico de Computadores · Tu equipo, en buenas manos" class="login-showcase-img">
+    <div class="login-brand-foot">
+      <span><strong>ER Services</strong> · Gestión de Soporte Técnico</span>
+      <span>Norte de Santander</span>
+    </div>
+  </section>
+
+  <section class="login-form-panel">
+    <div class="login-mobile-brand">
+      <img src="assets/brand/logo-emblem.png" alt="Logotipo ER Services">
+      <div>
+        <strong class="brand-name">ER Services</strong>
+        <span class="brand-tagline">Tu equipo, en buenas manos</span>
+      </div>
+    </div>
+
+    <div class="login-header">
+      <span class="login-eyebrow">Servicio Técnico de Computadores</span>
+      <h1>Iniciar sesión</h1>
+      <p>Ingresa con tus credenciales para acceder a tu espacio de trabajo.</p>
+    </div>
+
+    <form class="login-form" id="loginForm" novalidate>
+      <label class="fld">
+        Usuario o correo electrónico
+        <input type="text" id="loginUser" name="usuario" autocomplete="username" placeholder="Ej. admin o carlos@erservices.co" required>
+      </label>
+
+      <label class="fld">
+        Contraseña
+        <div class="pass-wrap">
+          <input type="password" id="loginPass" name="password" autocomplete="current-password" placeholder="Ingresa tu contraseña" required>
+          <button type="button" class="pass-toggle" id="togglePass" aria-label="Mostrar u ocultar contraseña" title="Mostrar u ocultar contraseña">
+            <svg class="ic" id="eyeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </button>
+        </div>
+      </label>
+
+      <div class="login-error" id="loginError" role="alert"></div>
+
+      <button type="submit" class="btn primary login-submit" id="btnLogin">Iniciar sesión</button>
+    </form>
+
+    <details class="demo-box" id="demoBox">
+      <summary>
+        <span>Cuentas de demostración (Modo prototipo)</span>
+        <span class="muted">Ver accesos</span>
+      </summary>
+      <p class="demo-note">
+        Prototipo frontend sin servidor: los datos y sesiones se simulan en el navegador (<code>localStorage</code>) para demostrar el flujo de roles.
+      </p>
+      <div class="demo-accounts" id="demoAccounts"></div>
+    </details>
+  </section>
+</main>
+<div id="toast" role="status"></div>
+<script src="js/data.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>
